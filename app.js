@@ -23,7 +23,11 @@ app.use(
 // تنظیم CORS با قابلیت ارسال کوکی و Credential
 app.use(
   cors({
-    origin: ["http://localhost:3000", "http://127.0.0.1:3000"],
+    origin: [
+      "http://localhost:3000",
+      "http://127.0.0.1:3000",
+      "https://game-iek495s0y-shahins-projects-3c5c7ad7.vercel.app",
+    ],
     credentials: true,
   })
 );
