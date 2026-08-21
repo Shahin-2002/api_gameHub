@@ -29,6 +29,8 @@ app.use(
       "https://game-iek495s0y-shahins-projects-3c5c7ad7.vercel.app",
     ],
     credentials: true,
+    methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "Authorization"],
   })
 );
 
